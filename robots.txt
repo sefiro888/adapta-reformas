@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://sefiro888.github.io/adapta-reformas/sitemap.xml
